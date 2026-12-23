@@ -61,7 +61,7 @@ Together, these documents provide additional evidence of my involvement in inter
 <h1 align="center">4Learn — Accessible Digital Learning</h1>
 <p align="center"><strong>Inclusive Design · Responsible Technology · Collaborative Software Engineering</strong></p>
 <p align="center">Helping adults build confidence with everyday digital technology through accessible lessons, interactive quizzes and privacy-conscious learning.</p>
-<p align="center"><a href="https://lubiejewskidaniel.github.io/RT2Pro-4Learn/"><strong>Explore 4Learn</strong></a> &nbsp;·&nbsp; <a href="#application-architecture">Architecture</a> &nbsp;·&nbsp; <a href="#team-and-individual-contributions">Team</a> &nbsp;·&nbsp; <a href="#testing-and-evaluation">Testing</a></p>
+<p align="center"><a href="https://lubiejewskidaniel.github.io/RT2Pro/"><strong>Explore 4Learn</strong></a> &nbsp;·&nbsp; <a href="#application-architecture">Architecture</a> &nbsp;·&nbsp; <a href="#team-and-individual-contributions">Team</a> &nbsp;·&nbsp; <a href="#testing-and-evaluation">Testing</a></p>
 
 | Learning content | Engineering | Documented validation | Accessibility evidence |
 | :--- | :--- | :--- | :--- |
@@ -101,7 +101,7 @@ A collaborative MSc Software Engineering project developed for the Responsible T
 
 ## Live Application
 
-**[Launch 4Learn](https://lubiejewskidaniel.github.io/RT2Pro-4Learn/)**
+**[Launch 4Learn](https://lubiejewskidaniel.github.io/RT2Pro/)**
 
 The application is hosted on GitHub Pages and can be accessed directly through a web browser. No installation or registration is required.
 
@@ -179,21 +179,7 @@ The application is organised around a Shared Application Foundation and three le
 
 The shared foundation provides common navigation, styling, routing, accessibility preferences and storage services. This allowed team members to develop their assigned features separately while working within the same application structure.
 
-```mermaid
-flowchart TD
-    A[Browser: 4Learn] --> F[Shared Application Foundation]
-    F --> R[Hash router and focus management]
-    F --> C[Shared layout and UI components]
-    F --> P[Accessibility preferences]
-    F --> S[Consent-aware storage service]
-    R --> L[Lessons module]
-    R --> Q[Quiz module]
-    R --> G[Progress module]
-    P --> S
-    G --> S
-    S -->|Optional storage allowed| B[(Browser localStorage)]
-    S -->|Optional storage declined| M[In-memory session data]
-```
+![System architecture diagram — RT2Pro-4Learn](architecture.svg)
 
 *Conceptual architecture: a shared foundation connects independently developed learning features; persistence remains a user-controlled local-browser decision.*
 
