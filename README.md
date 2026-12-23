@@ -61,7 +61,7 @@ Together, these documents provide additional evidence of my involvement in inter
 <h1 align="center">4Learn — Accessible Digital Learning</h1>
 <p align="center"><strong>Inclusive Design · Responsible Technology · Collaborative Software Engineering</strong></p>
 <p align="center">Helping adults build confidence with everyday digital technology through accessible lessons, interactive quizzes and privacy-conscious learning.</p>
-<p align="center"><a href="https://lubiejewskidaniel.github.io/RT2Pro/"><strong>Explore 4Learn</strong></a> &nbsp;·&nbsp; <a href="#application-architecture">Architecture</a> &nbsp;·&nbsp; <a href="#team-and-individual-contributions">Team</a> &nbsp;·&nbsp; <a href="#testing-and-evaluation">Testing</a></p>
+<p align="center"><a href="https://lubiejewskidaniel.github.io/RT2Pro-4Learn/"><strong>Explore 4Learn</strong></a> &nbsp;·&nbsp; <a href="#application-architecture">Architecture</a> &nbsp;·&nbsp; <a href="#team-and-individual-contributions">Team</a> &nbsp;·&nbsp; <a href="#testing-and-evaluation">Testing</a></p>
 
 | Learning content | Engineering | Documented validation | Accessibility evidence |
 | :--- | :--- | :--- | :--- |
@@ -101,7 +101,7 @@ A collaborative MSc Software Engineering project developed for the Responsible T
 
 ## Live Application
 
-**[Launch 4Learn](https://lubiejewskidaniel.github.io/RT2Pro/)**
+**[Launch 4Learn](https://lubiejewskidaniel.github.io/RT2Pro-4Learn/)**
 
 The application is hosted on GitHub Pages and can be accessed directly through a web browser. No installation or registration is required.
 
